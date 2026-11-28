@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muri Mixture Menu · Vizag Beach</title>
+<meta name="theme-color" content="#0e7fa8">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font:18px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff6e0;color:#2a2118}
+.hero{position:relative;height:250px;background:#3aa0c8 center/cover;display:flex;flex-direction:column;justify-content:flex-end;padding:20px 18px;color:#fff}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b4f6c00 0%,#0b4f6c99 100%)}
+.hero>*{position:relative;text-shadow:0 2px 8px #0008}
+.hero small{font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.hero h1{font-size:38px;line-height:1.05;margin:4px 0 6px;font-weight:800}
+.hero p{font-size:17px}
+.wave{height:22px;background:#fff6e0;margin-top:-21px;position:relative;border-radius:22px 22px 0 0}
+main{padding:6px 14px 20px;max-width:640px;margin:auto}
+.card{display:flex;gap:14px;align-items:center;background:#fff;border-radius:20px;padding:12px;margin:14px 0;box-shadow:0 3px 14px #7a4b1a22}
+.card img{width:112px;height:112px;border-radius:16px;object-fit:cover;flex:none;background:#eee}
+.card h2{font-size:23px;line-height:1.15}
+.card p{font-size:16px;color:#6b5a48;margin:3px 0 6px}
+.price{font-size:24px;font-weight:800;color:#c2410c}
+.stall{border-radius:20px;overflow:hidden;margin:14px 0;position:relative;background:#fff;box-shadow:0 3px 14px #7a4b1a22}
+.stall img{width:100%;height:170px;object-fit:cover;display:block}
+.stall div{padding:12px 14px}.stall b{font-size:21px}.stall span{display:block;font-size:16px;color:#6b5a48}
+.note{font-size:14px;color:#6b5a48;text-align:center;margin:18px 0}
+footer{font-size:12px;color:#7d6c59;padding:0 16px 30px;max-width:640px;margin:auto}
+footer ul{padding-left:16px;margin:6px 0}footer a{color:#7d6c59}
+</style></head><body>
+<header class="hero" id="h"><small>Vizag · Beach Road</small><h1>Muri Mixture</h1><p>Fresh puffed rice, mixed in front of you</p></header><div class="wave"></div>
+<main>
+<div class="stall"><img id="i0" alt="Muri mixture stall with toppings in bowls"><div><b>Pick your toppings</b><span>Onion, chilli, peanuts, lime, sev, coriander. Tell us how spicy.</span></div></div>
+<div class="card"><img id="i1" alt="Jhalmuri"><div><h2>Muri Mixture</h2><p>Classic puffed rice, onion, chilli, spice mix</p><div class="price">₹40</div></div></div>
+<div class="card"><img id="i4" alt="Masala muri with chana"><div><h2>Masala Muri</h2><p>Spicy muri with chana and masala</p><div class="price">₹50</div></div></div>
+<div class="card"><img id="i2" alt="Bhel style muri"><div><h2>Bhel Muri</h2><p>Puffed rice with sev, tomato and tangy chutney</p><div class="price">₹60</div></div></div>
+<div class="card"><img id="i3" alt="Muri with fritter"><div><h2>Muri with Bajji</h2><p>Muri mixture served with a hot fried fritter</p><div class="price">₹70</div></div></div>
+<p class="note">Sample prices for this demo. Ask the seller for today's price.</p>
+</main>
+<footer>Photos from Wikimedia Commons, used under their free licences (share-alike applies to the photos only). Beach photo: RK Beach, Visakhapatnam.<ul><li><a href="https://commons.wikimedia.org/wiki/File:Jhal_Muri_(Masala_Muri).jpg" target="_blank" rel="noopener">Jhal Muri (Masala Muri).jpg</a> by Auli Raha (অলি রাহা), CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Jhalmuri.jpg" target="_blank" rel="noopener">Jhalmuri.jpg</a> by Rupamdas75, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Puffed_rice_bhelpuri.jpg" target="_blank" rel="noopener">Puffed rice bhelpuri.jpg</a> by Vidya pmysore, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Homemade_jhalmuri_.jpg" target="_blank" rel="noopener">Homemade jhalmuri .jpg</a> by Ferdous, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Jhalmuri_with_chola,in_Khulna.jpg" target="_blank" rel="noopener">Jhalmuri with chola,in Khulna.jpg</a> by Sanjidh90, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:RK_Beach_Visakhapatnam_Nov_2012_-_02.JPG" target="_blank" rel="noopener">RK Beach Visakhapatnam Nov 2012 - 02.JPG</a> by Rishabh Tatiraju, CC BY-SA 3.0</li></ul></footer>
+<script src="imgs.js"></script>
+<script>
+for(const k of [0,1,2,3,4]){const e=document.getElementById('i'+k);if(e)e.src=IMG[k]}
+document.getElementById('h').style.backgroundImage='url('+IMG[5]+')';
+</script></body></html>
